@@ -1,0 +1,38 @@
+body{
+    margin:0;
+    background:#111;
+    color:white;
+    font-family:Arial,sans-serif;
+    text-align:center;
+}
+
+h1{
+    margin-top:20px;
+}
+
+.controls{
+    margin:20px;
+}
+
+button{
+    padding:10px 20px;
+    margin:10px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    background:#00bcd4;
+    color:white;
+}
+
+#array{
+    height:400px;
+    display:flex;
+    justify-content:center;
+    align-items:flex-end;
+}
+
+.bar{
+    width:10px;
+    background:cyan;
+    margin:1px;
+}

@@ -1,0 +1,58 @@
+body{
+    margin:0;
+    background:#111;
+    color:white;
+    font-family:Arial;
+    text-align:center;
+}
+
+h1{
+    margin:10px;
+}
+
+.controls{
+    margin:10px;
+}
+
+button{
+    padding:10px 15px;
+    margin:5px;
+    border:none;
+    cursor:pointer;
+    background:#00bcd4;
+    color:white;
+    border-radius:5px;
+}
+
+#grid{
+    display:grid;
+    grid-template-columns: repeat(20, 25px);
+    justify-content:center;
+    margin-top:20px;
+}
+
+.cell{
+    width:25px;
+    height:25px;
+    border:1px solid #333;
+}
+
+.start{
+    background:green;
+}
+
+.end{
+    background:red;
+}
+
+.wall{
+    background:black;
+}
+
+.visited{
+    background:#2196f3;
+}
+
+.path{
+    background:yellow;
+}

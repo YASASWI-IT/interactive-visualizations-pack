@@ -1,0 +1,21 @@
+body{
+    margin:0;
+    background:#111;
+    color:white;
+    text-align:center;
+    font-family:Arial;
+}
+
+h1{
+    margin:10px;
+}
+
+input{
+    margin:10px;
+}
+
+canvas{
+    display:block;
+    margin:auto;
+    background:black;
+}

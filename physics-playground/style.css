@@ -1,0 +1,17 @@
+body{
+    margin:0;
+    background:#111;
+    overflow:hidden;
+    color:white;
+    text-align:center;
+    font-family:Arial;
+}
+
+h1{
+    position:absolute;
+    width:100%;
+}
+
+canvas{
+    display:block;
+}
